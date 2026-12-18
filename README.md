@@ -5,7 +5,7 @@
 [![CodeQL](https://github.com/kyhau/saml2aws-multi/workflows/CodeQL/badge.svg)](https://github.com/kyhau/saml2aws-multi/actions/workflows/codeql-analysis.yml)
 [![Snyk Checks](https://github.com/kyhau/saml2aws-multi/workflows/Snyk%20Checks/badge.svg)](https://github.com/kyhau/saml2aws-multi/actions/workflows/snyk.yml)
 [![Secrets Scan](https://github.com/kyhau/saml2aws-multi/workflows/Secrets%20Scan/badge.svg)](https://github.com/kyhau/saml2aws-multi/actions/workflows/secrets-scan.yml)
-![Python Version](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-blue)
+![Python Version](https://img.shields.io/badge/python-3.13%20%7C%203.14%20%7C%203.15-blue)
 ![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/kyhau/saml2aws-multi)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](http://en.wikipedia.org/wiki/MIT_License)
@@ -16,7 +16,7 @@ A helper script providing an easy-to-use command line interface to login and ret
 
 All notable changes to this project will be documented in [CHANGELOG](./CHANGELOG.md).
 
-**Supports Python 3.12, 3.13, 3.14**
+**Supports Python 3.13, 3.14, 3.15**
 
 ## ✨ Features
 
@@ -34,7 +34,7 @@ All notable changes to this project will be documented in [CHANGELOG](./CHANGELO
 - **[Dependabot](https://docs.github.com/en/code-security/dependabot)** - Automated dependency updates ([config](.github/dependabot.yml))
 
 ### 🚀 CI/CD
-- **[GitHub Actions](https://github.com/features/actions)** - Automated testing across Python 3.12-3.14
+- **[GitHub Actions](https://github.com/features/actions)** - Automated testing across Python 3.13-3.15
 - **[Codecov](https://codecov.io/)** - Code coverage reporting
 - **Stale Issue Management** - Automatically closes inactive issues
 
@@ -146,7 +146,7 @@ Commands:
 
 Before installing, ensure you have:
 
-1. **Python 3.12+** installed
+1. **Python 3.13+** installed
 2. **[saml2aws](https://github.com/Versent/saml2aws)** installed
    - See [install-saml2aws.sh](install-saml2aws.sh) for a Linux installation script
    - For other platforms, follow the [official installation guide](https://github.com/Versent/saml2aws#install)
