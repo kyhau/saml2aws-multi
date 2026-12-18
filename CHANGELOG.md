@@ -1,6 +1,16 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+1.4.0 - 2026-12-18
+==================
+- **Fixed Dependabot security alerts** by updating `urllib3` 2.7.0 → 2.8.1 and `black` 26.5.1 → 26.12.0 in `poetry.lock`, and raised the `black` constraint to `^26.10` so a fresh resolve cannot pick a vulnerable release
+- **Added Python 3.15 support** (classifier, CI test matrix, README)
+- **Dropped Python 3.12 support**; minimum is now Python 3.13
+- **Single source for tool versions**: `.tool-versions` now sets the lint Python version, the Codecov upload version and the Poetry version (updated from 1.8.4 to 2.2.1 to match `poetry.lock`) used by CI
+- **Pinned all GitHub Actions** (including `actions/*`, `github/codeql-action/*`, `codecov/codecov-action`, `dependabot/fetch-metadata`) to commit SHAs with the release version in a comment
+- **Updated Black `target-version`** to `py313` and moved the lint and coverage jobs from Python 3.14 to 3.15
+- **Updated Cursor rule** to list Python 3.13+
+
 1.3.1 - 2026-06-22
 ==================
 - **Fixed compatibility with saml2aws < 2.37.0** — `--stdin-password` is now detected at runtime via `saml2aws login --help`; older binaries fall back to passing the password as a CLI argument
